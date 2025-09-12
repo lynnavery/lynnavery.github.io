@@ -26,5 +26,10 @@
     },
     "time": "7:30PM",
     "price": "$15",
-    "image": "https://steropes.feralhosting.com/ephemera/events/auwbe.png"
+    "image": "https://steropes.feralhosting.com/ephemera/events/auwbe.png",
+    "videos": [
+        {
+            "url": "https://www.youtube.com/watch?v=a1DzmvCRKSQ"
+        }
+    ]
 }
